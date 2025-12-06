@@ -1,0 +1,78 @@
+# ==========================
+# Python Ignored Files
+# ==========================
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ==========================
+# Virtual Environments
+# ==========================
+
+.venv/
+venv/
+env/
+
+# ==========================
+# VS Code
+# ==========================
+
+.vscode/
+
+# ==========================
+# Data & Graph Files
+# (avoid uploading heavy datasets)
+# ==========================
+
+data/
+datasets/
+raw_sleepedf/
+SleepEDF_graphs/
+cursor/
+
+*.edf
+*.mat
+*.csv
+*.npz
+*.npy
+*.json
+
+# ==========================
+# Model Weights / Checkpoints
+# ==========================
+
+*.h5
+*.ckpt
+checkpoints/
+logs/
+pretrained/
+
+# ==========================
+# OS generated files
+# ==========================
+
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Image files
+# (optional — remove this if you want screenshots in repo)
+# ==========================
+
+*.JPG
+*.JPEG
+*.png
+
+# ==========================
+# Jupyter Notebook
+# ==========================
+
+.ipynb_checkpoints/
+
+# ==========================
+# Cache
+# ==========================
+
+.cache/ 
